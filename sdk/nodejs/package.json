@@ -1,0 +1,11 @@
+{
+  "name": "iran-receipt-shield-sdk",
+  "version": "2.5.0",
+  "description": "Iranian Bank Receipt Verification SDK for Node.js Telegram Bots",
+  "main": "receiptShield.js",
+  "author": "@Camaeal (@GrokCreator | @GrokCreatorBot)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

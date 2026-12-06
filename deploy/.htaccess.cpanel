@@ -1,0 +1,7 @@
+PassengerEnabled On
+PassengerAppRoot /home/USERNAME/iran-receipt-shield
+PassengerBaseURI /
+PassengerPython /home/USERNAME/virtualenv/iran-receipt-shield/3.11/bin/python
+SetEnv RS_ADMIN_TOKEN change-me-strong-token
+SetEnv RS_RUN_JOBS 0
+SetEnv RS_DATA_DIR /home/USERNAME/iran-receipt-shield/data

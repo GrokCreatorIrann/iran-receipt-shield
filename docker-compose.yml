@@ -1,0 +1,14 @@
+services:
+  iran-receipt-shield:
+    build: .
+    container_name: iran-receipt-shield
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      RS_ADMIN_TOKEN: "${RS_ADMIN_TOKEN:-change-me-strong-token}"
+      RS_DATA_DIR: "/data"
+      RS_OCR_LANG: "fas+eng"
+      RS_RATE_LIMIT: "120"
+    volumes:
+      - ./data:/data

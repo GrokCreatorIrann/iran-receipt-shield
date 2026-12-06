@@ -1,0 +1,8 @@
+flask>=3.0
+requests>=2.31
+pillow>=10.0
+numpy>=1.26
+opencv-python-headless>=4.9
+pytesseract>=0.3.10
+gunicorn>=21.2
+pytest>=8.0
